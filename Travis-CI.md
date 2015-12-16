@@ -1,4 +1,4 @@
-Swiftenv can easily be installed on TravisCI. A minimal travis file that works on both OS X and Linux can be found at:
+Swiftenv can easily be installed on Travis CI. A minimal travis file that works on both OS X and Linux can be found at:
 
 ```yaml
 os:
