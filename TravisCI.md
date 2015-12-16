@@ -15,4 +15,4 @@ script:
 - swift build
 ```
 
-**NOTE**: *It will automatically install your Swift version found in `.swift-version`.
+**NOTE**: *It will automatically install your Swift version found in `.swift-version`*.
