@@ -16,3 +16,8 @@ script:
 ```
 
 **NOTE**: *It will automatically install your Swift version found in the `.swift-version` file, or in the environment variable `SWIFTENV_VERSION`*.
+
+
+##### Real world examples
+
+- [Curassow](https://github.com/kylef/Curassow) - Tests against Linux and OS X
