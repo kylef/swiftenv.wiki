@@ -9,9 +9,8 @@ sudo: required
 dist: trusty
 osx_image: xcode7.2
 install:
-- curl -sL https://gist.githubusercontent.com/kylef/5c0475ff02b7c7671d2a/raw/d1db86e02ec31e93c623d4632f8b229c8a8c1793/swiftenv-install.sh | bash
+- eval "$(curl -sL https://gist.githubusercontent.com/kylef/5c0475ff02b7c7671d2a/raw/98dae83d630ca15b65288a8f808eae3ec5cea313/swiftenv-install.sh)"
 script:
-- . ~/.swiftenv/init
 - swift build
 ```
 
