@@ -1,1 +1,0 @@
-These instructions have moved to the swiftenv website: https://swiftenv.fuller.li/en/latest/integrations/travis-ci.html
